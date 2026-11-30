@@ -72,7 +72,7 @@ def check_license():
             check_license()
             return
     else:
-        print(f"{Y}[!] هذه الأداة محمية. يرجى إدخال كود التفعيل.{RESET}\n")
+        print(f"{Y}Activation Code.{RESET}\n")
         code = input(f"{R}<[●]> {W}ENTER ACTIVATION CODE {R}>>> {W}").strip()
         
         # التحقق من الكود (مثال: Zeus_003_CVB100093)
@@ -85,7 +85,7 @@ def check_license():
                 with open(LICENSE_FILE, "w") as f:
                     f.write(f"{now.strftime('%Y-%m-%d %H:%M:%S')}|{days_allowed}")
                 
-                print(f"\n{G}[+] تم تفعيل الأداة بنجاح لمدة {days_allowed} أيام!{RESET}")
+                print(f"\n{G} Successfully Activated {days_allowed} أيام!{RESET}")
                 time.sleep(2)
             except:
                 print(f"\n{R}[!] كود غير صالح. يرجى المحاولة مرة أخرى.{RESET}")
